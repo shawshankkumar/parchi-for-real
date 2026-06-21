@@ -8,7 +8,7 @@
       // Any deep link / unknown path is redirected to the app root under /parchi/,
       // preserving the query string (?g=...) and hash so deep links keep working.
       (function () {
-        var base = "/parchi/";
+        var base = "/parchi-for-real/";
         var l = window.location;
         var target = l.protocol + "//" + l.host + base + l.search + l.hash;
         l.replace(target);

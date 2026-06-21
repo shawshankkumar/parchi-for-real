@@ -8,14 +8,14 @@ compatibility_date = "2025-06-01"
 [[d1_databases]]
 binding = "DB"
 database_name = "parchi"
-database_id = ""
+database_id = "b8829329-729a-4943-8839-78f0d80462d2"
 
 # --- public-ish vars ---
 [vars]
 # Your renderer (GitHub Pages) URL. `parchi setup` fills this in from your repo,
 # e.g. "https://<you>.github.io/<repo>/". Used only to build the renderer_url in
 # the discovery doc; safe to commit.
-RENDERER_BASE = ""
+RENDERER_BASE = "https://shawshankkumar.github.io/parchi-for-real/"
 
 # NOTE: AGENT_KEY is intentionally NOT declared here. Defining it as a plain var
 # (even "") OVERWRITES the `wrangler secret put AGENT_KEY` secret on every deploy,
