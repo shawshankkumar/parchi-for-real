@@ -97,3 +97,7 @@ no built-in default — Parchi only ever talks to your own deployment.
 [Bun](https://bun.sh) manages deps and drives `bunx wrangler` / `vite`. The Worker
 runs on Cloudflare's workerd via Wrangler. The CLI is dependency-free and portable
 (Node 18+ or Bun). See [`CONTRACT.md`](CONTRACT.md) for the full interface.
+
+## Stacked PRs
+
+This repo uses [`gh stack`](https://gh.io/stacks) for stacked pull requests.
