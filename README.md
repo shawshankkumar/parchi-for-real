@@ -101,3 +101,4 @@ runs on Cloudflare's workerd via Wrangler. The CLI is dependency-free and portab
 ## Stacked PRs
 
 This repo uses [`gh stack`](https://gh.io/stacks) for stacked pull requests.
+Run `gh stack view` to see the current stack, and `gh stack sync` after review.
